@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "713907946074",
+    "project_id": "hstl-mgmt-stjm",
+    "storage_bucket": "hstl-mgmt-stjm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713907946074:android:12e7d175f80f6251f68e63",
+        "android_client_info": {
+          "package_name": "com.example.smart_hostel_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn_XfPwyXYltwSKMo0EBbH4vzztjah2cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
